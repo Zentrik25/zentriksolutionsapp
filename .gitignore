@@ -1,0 +1,28 @@
+# =========================
+# Backend secrets (NEVER COMMIT)
+# =========================
+zentrik-backend/.env
+.env
+.env.*
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+
+# =========================
+# Node
+# =========================
+node_modules/
+
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
